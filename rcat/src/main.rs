@@ -18,7 +18,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let cli = Cli::parse();
     let mut line_num = 1;
     let mut has_error = false;
-    let mut out = io::stdout().lock(); // Захватываем вывод один раз
+    let mut out = io::stdout().lock();
 
     if cli.files.is_empty() {
         let mut stdin = io::stdin().lock();
