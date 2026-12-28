@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["rng_core", "rcat", "rchgrp", "recho", "rfalse", "rtrue", "ryes"]
+members = ["rng_core", "rcat", "rchgrp", "recho", "rfalse", "rtrue", "ryes", "rchown"]
 
 [workspace.dependencies]
 nix = { features = ["user"], version = "0.32.0" }
