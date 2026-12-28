@@ -1,0 +1,9 @@
+[package]
+name = "rchown"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap.workspace = true
+nix.workspace = true
+rng_core.workspace = true
