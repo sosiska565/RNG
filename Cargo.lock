@@ -187,6 +187,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "rchmod"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "nix",
+ "rng_core",
+]
+
+[[package]]
 name = "rchown"
 version = "0.1.0"
 dependencies = [

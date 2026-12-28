@@ -5,7 +5,7 @@ use nix;
 use rng_core::error::AppError;
 
 #[derive(Parser)]
-#[command(name = "rchgrp", about = "GNU chgrp rewritten in Rust")]
+#[command(name = "rchown", about = "GNU chown rewritten in Rust")]
 struct Cli {
     owner: String,
     #[arg(required = true)]
